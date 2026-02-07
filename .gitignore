@@ -1,0 +1,14 @@
+__pycache__/
+venv/
+data/
+*.pyc
+*.pyo
+*.pyd
+*.pyw
+*.pyz
+*.pywz
+*.pyzw
+*.pyz
+*.pywz
+*.pyzw
+health_tracker/__pycache__/
